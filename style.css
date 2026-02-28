@@ -1,0 +1,141 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding-top: 70px;
+    background: linear-gradient(135deg, #eef2f3, #d9e4f5);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(90deg, #4e73df, #1cc88a);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: 600;
+    color: white !important;
+}
+
+/* MAIN CONTENT */
+.main-content {
+    flex: 1;
+    padding-bottom: 80px;
+}
+
+/* HERO */
+.hero {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-weight: 700;
+    font-size: 48px;
+    color: #2c3e50;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* BUTTONS */
+.btn-custom {
+    background: linear-gradient(90deg, #4e73df, #1cc88a);
+    border: none;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(78,115,223,0.4);
+}
+
+/* CARDS */
+.card {
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* FORM */
+.form-container {
+    max-width: 400px;
+    margin: auto;
+    margin-top: 80px;
+}
+
+/* TABLE STYLING */
+.table-container {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.table thead {
+    background: linear-gradient(90deg, #4e73df, #1cc88a);
+    color: white;
+}
+
+.table tbody tr:hover {
+    background-color: #f2f2f2;
+}
+
+/* FOOTER */
+footer {
+    background: #343a40;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* PRODUCT FORM STYLING */
+.product-form-container {
+    max-width: 500px;
+    margin: auto;
+    margin-top: 80px;
+}
+
+.product-form-card {
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    background: white;
+}
+
+.product-form-card h3 {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.btn-save {
+    background: linear-gradient(90deg,#1cc88a,#36b9cc);
+    border: none;
+    color: white;
+    border-radius: 30px;
+    padding: 10px 20px;
+}
+
+.btn-save:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(28,200,138,0.4);
+}
